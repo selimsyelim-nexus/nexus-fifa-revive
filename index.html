@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=ed083605-212f-4fdc-9e73-36867f2afe6b
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXUS FIFA REVIVE | Official Site by NEXUS SPORTS</title>
+<meta name="description" content="NEXUS FIFA REVIVE by NEXUS SPORTS brings back the old FIFA Mobile, our own way. Download the BETA for Android.">
+<meta name="description" lang="ar" content="NEXUS FIFA REVIVE من NEXUS SPORTS تعيد فيفا موبايل القديمة بطريقتنا. حمّل نسخة BETA لأندرويد.">
+<meta property="og:title" content="NEXUS FIFA REVIVE | Official Site">
+<meta property="og:description" content="NEXUS FIFA REVIVE by NEXUS SPORTS brings back the old FIFA Mobile, our own way. Download the BETA.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="photos/og-image.png">
+<meta name="theme-color" content="#0d0409">
+<link rel="icon" type="image/png" href="photos/nexus-logo-512.png">
+<style>
+
+.nxs{
+  --bg:#0d0409;
+  --bg2:#1b0713;
+  --maroon:#4a0f2a;
+  --gold:#e9c48a;
+  --gold-2:#f7e2bb;
+  --rose:#f0b3ad;
+  --ink:#f6eef0;
+  --muted:#c9adb7;
+  --line:rgba(233,196,138,.22);
+}
+.nxs, .nxs *{box-sizing:border-box}
+.nxs, .nxs{margin:0;padding:0}
+.nxs{
+  background:
+    radial-gradient(1100px 600px at 50% -12%, rgba(120,20,60,.55), transparent 62%),
+    radial-gradient(800px 500px at 85% 12%, rgba(233,196,138,.10), transparent 60%),
+    radial-gradient(700px 500px at 8% 30%, rgba(240,179,173,.07), transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg2) 45%, #12060d 100%);
+  color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.nxs .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nxs a{color:inherit;text-decoration:none}
+.nxs .nx-header{
+  position:sticky;top:0;z-index:20;
+  backdrop-filter:blur(14px);
+  background:linear-gradient(180deg, rgba(13,4,9,.92), rgba(13,4,9,.55));
+  border-bottom:1px solid var(--line);
+}
+.nxs .nx-nav{display:flex;align-items:center;gap:18px;height:74px}
+.nxs .nx-brand{display:flex;align-items:center;gap:12px}
+.nxs .nx-brand img{width:46px;height:46px;display:block;filter:drop-shadow(0 4px 14px rgba(0,0,0,.55))}
+.nxs .nx-brand b{font-family:Impact,"Arial Black",system-ui,sans-serif;letter-spacing:.14em;font-size:14px;color:var(--gold-2)}
+.nxs .nx-flag{height:30px;width:auto;margin-inline-start:auto;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.nxs .nx-flag[hidden]{display:none}
+.nxs .nx-flaglink{display:flex;margin-inline-start:auto}
+.nxs .nx-flaglink .nx-flag{margin-inline-start:0}
+.nxs .nx-flaglink+.nx-links{margin-inline-start:0}
+.nxs .nx-flag:not([hidden])+.nx-links{margin-inline-start:0}
+.nxs .nx-links{display:flex;gap:26px;margin-inline-start:auto;font-size:15px;font-weight:600;color:var(--muted)}
+.nxs .nx-links a:hover{color:var(--gold-2)}
+.nxs .nx-cta{
+  font-size:14px;font-weight:800;padding:10px 18px;border-radius:999px;
+  background:linear-gradient(135deg,#f7e2bb,#e0b478 55%,#b98546);
+  color:#2a0a17;box-shadow:0 8px 24px rgba(224,180,120,.28);
+}
+.nxs .nx-hero{position:relative;padding:64px 0 24px;text-align:center}
+.nxs .nx-hero:before{
+  content:"";position:absolute;inset:auto 0 0 0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(233,196,138,.35),transparent);
+}
+.nxs .nx-hero-logo{
+  width:min(300px,62vw);height:auto;display:block;margin:0 auto 26px;
+  filter:drop-shadow(0 26px 60px rgba(0,0,0,.75)) drop-shadow(0 0 46px rgba(233,196,138,.16));
+}
+.nxs .nx-kicker{
+  display:inline-block;font-size:13px;font-weight:700;letter-spacing:.22em;
+  color:var(--gold);border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;margin-bottom:22px;background:rgba(233,196,138,.06);
+}
+.nxs .nx-tagline{
+  font-size:clamp(28px,5vw,54px);font-weight:900;line-height:1.25;margin:0 auto 18px;max-width:14ch;
+  background:linear-gradient(180deg,#fff7ec 0%,var(--gold-2) 38%,#e0b478 68%,#a9762f 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 18px 50px rgba(224,180,120,.16);
+}
+.nxs .nx-sub{
+  font-size:clamp(15px,1.6vw,19px);line-height:1.9;color:var(--muted);
+  max-width:56ch;margin:0 auto 34px;
+}
+.nxs .nx-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.nxs .btn{
+  display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:16px;
+  padding:15px 28px;border-radius:14px;border:1px solid transparent;cursor:pointer;
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.nxs .btn:hover{transform:translateY(-2px)}
+.nxs .btn-gold{
+  background:linear-gradient(135deg,#fbe9c8,#e6bb80 50%,#b8843f);
+  color:#2a0a17;box-shadow:0 14px 34px rgba(230,187,128,.3);
+}
+.nxs .btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--gold-2)}
+.nxs .btn svg{width:20px;height:20px;flex:0 0 auto}
+.nxs .nx-strip{
+  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+  padding:26px 0 10px;color:var(--muted);font-size:14px;font-weight:600;
+}
+.nxs .nx-strip span{
+  border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.03);
+}
+.nxs section{padding:74px 0}
+.nxs .nx-h2{
+  font-size:clamp(24px,3vw,36px);font-weight:900;margin:0 0 14px;
+  background:linear-gradient(180deg,#fff6e8,#e9c48a 60%,#c8944f);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.nxs .nx-lead{color:var(--muted);font-size:17px;line-height:1.95;max-width:62ch;margin:0 0 34px}
+.nxs .nx-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nxs .card{
+  border:1px solid var(--line);border-radius:18px;padding:26px 22px;
+  background:linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+  box-shadow:0 20px 40px rgba(0,0,0,.28);
+}
+.nxs .card h3{margin:0 0 10px;font-size:19px;color:var(--gold-2);font-weight:800}
+.nxs .card p{margin:0;color:var(--muted);font-size:15px;line-height:1.85}
+.nxs .nx-social{
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:radial-gradient(700px 320px at 50% 0%, rgba(120,20,60,.35), transparent 70%);
+}
+.nxs .nx-social-inner{text-align:center}
+.nxs .nx-social-links{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:8px}
+.nxs .social-btn{
+  display:inline-flex;align-items:center;gap:14px;padding:16px 26px;border-radius:16px;
+  font-weight:900;letter-spacing:.06em;font-size:15px;
+  border:1px solid rgba(233,196,138,.3);
+  background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+  color:var(--gold-2);transition:transform .15s ease,border-color .15s ease,background .15s ease;
+}
+.nxs .social-btn:hover{transform:translateY(-2px);border-color:rgba(233,196,138,.65);background:linear-gradient(180deg, rgba(255,255,255,.1), rgba(255,255,255,.03))}
+.nxs .social-btn .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;
+}
+.nxs .social-btn .ico svg{width:24px;height:24px}
+.nxs .yt .ico{background:linear-gradient(135deg,#ff2f2f,#c40000);box-shadow:0 10px 26px rgba(255,47,47,.32)}
+.nxs .dc .ico{background:linear-gradient(135deg,#7289ff,#5865f2);box-shadow:0 10px 26px rgba(88,101,242,.35)}
+.nxs .tt .ico{background:linear-gradient(135deg,#25f4ee,#000 55%,#fe2c55)}
+.nxs .social-btn small{display:block;font-weight:600;letter-spacing:0;font-size:12px;color:var(--muted);margin-top:2px}
+.nxs .social-btn.soon{opacity:.62;cursor:default}
+.nxs .social-btn.soon:hover{transform:none;border-color:rgba(233,196,138,.3)}
+.nxs footer{padding:40px 0 54px;color:var(--muted);font-size:13.5px}
+.nxs .nx-foot{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.nxs .nx-foot img{width:34px;height:34px;opacity:.9}
+
+@media (max-width:860px){
+
+.nxs .nx-cards{grid-template-columns:1fr}
+.nxs .nx-links{display:none}
+.nxs .nx-hero{padding:38px 0 18px}
+.nxs section{padding:54px 0}
+}
+
+.nxs{min-height:100vh;}
+html, body, #root { margin: 0; min-height: 100%; background: #0d0409; }
+
+.nxs[hidden]{display:none}
+
+</style>
+</head>
+<body>
+<div class="nxs" id="nxs-en" lang="en" dir="ltr">
+
+<header class="nx-header">
+  <div class="wrap nx-nav">
+    <a class="nx-brand" href="#top">
+      <img src="photos/nexus-logo-512.png" alt="NEXUS SPORTS">
+      <b>NEXUS</b>
+    </a>
+    <a class="nx-flaglink" href="#" data-lang="ar" role="button"><img class="nx-flag" id="nx-flag" alt="English" src="photos/flag-en.jpg"></a>
+    <nav class="nx-links">
+      <a href="#about">About</a>
+      <a href="#download">Download</a>
+      <a href="#social">Social</a>
+    </nav>
+    <a class="nx-cta" href="#download">Get NEXUS</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="nx-hero wrap">
+    <img class="nx-hero-logo" src="photos/nexus-logo.png" alt="NEXUS SPORTS logo">
+    <div class="nx-kicker">NEXUS SPORTS</div>
+    <h1 class="nx-tagline">The FIFA Mobile you grew up with is back. Our way this time.</h1>
+    <p class="nx-sub">
+      The same feeling we played years ago, rebuilt from scratch in our own version: cards, updates and a community that plays together.
+    </p>
+    <div class="nx-actions">
+      <a class="btn btn-gold" href="#download">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v11.6l4.3-4.3 1.4 1.4L12 18.4 6.3 11.7l1.4-1.4L12 14.6V3z"/><path d="M5 19h14v2H5z"/></svg>
+        Get NEXUS
+      </a>
+      <a class="btn btn-ghost" href="https://youtube.com/@nexus_sports-r6s?si=iKgiUho5NgKuw9sc" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+        Watch us on YouTube
+      </a>
+    </div>
+    <div class="nx-strip">
+      <span>Free to download</span>
+      <span>Android</span>
+      <span>Ongoing updates</span>
+    </div>
+  </section>
+
+  <section id="about" class="wrap">
+    <h2 class="nx-h2">What is NEXUS?</h2>
+    <p class="nx-lead">
+      NEXUS is more than another copy. We took what we loved about the old FIFA Mobile and rebuilt it our way: the same excitement, the same cards you dreamed about, with a new spirit and content we make ourselves.
+    </p>
+    <div class="nx-cards">
+      <div class="card">
+        <h3>The old feeling</h3>
+        <p>The game we stayed up playing with friends is back, with the same spirit and none of it lost in the details.</p>
+      </div>
+      <div class="card">
+        <h3>Cards and updates</h3>
+        <p>New cards and changing seasons, so the game stays alive and no two days feel the same.</p>
+      </div>
+      <div class="card">
+        <h3>A community that plays with you</h3>
+        <p>You are not alone. Everything new lands on our channels first, and we listen to you before we add anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="wrap" style="text-align:center">
+    <h2 class="nx-h2">Download</h2>
+    <p class="nx-lead" style="margin-inline:auto">
+      Currently only the BETA version is available.
+    </p>
+    <div class="nx-actions">
+      <a class="btn btn-gold" href="https://modsfire.com/2w4GW3G0H3Qof01" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v11.6l4.3-4.3 1.4 1.4L12 18.4 6.3 11.7l1.4-1.4L12 14.6V3z"/><path d="M5 19h14v2H5z"/></svg>
+        DOWNLOAD BETA
+      </a>
+    </div>
+  </section>
+
+  <section id="social" class="nx-social">
+    <div class="wrap nx-social-inner">
+      <h2 class="nx-h2">Follow us</h2>
+      <p class="nx-lead" style="margin-inline:auto">Everything new drops on our social channels first.</p>
+      <div class="nx-social-links">
+        <a class="social-btn yt" href="https://youtube.com/@nexus_sports-r6s?si=iKgiUho5NgKuw9sc" target="_blank" rel="noopener">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+          </span>
+          <span>NEXUS ON YOUTUBE<small>Subscribe to the channel</small></span>
+        </a>
+        <a class="social-btn tt" href="https://www.tiktok.com/@elite11_nexus_studios?_r=1&amp;_t=ZS-9Bvmlzv8YT3" target="_blank" rel="noopener">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.8a4.8 4.8 0 0 1-1.2-3.1h-3v11.1a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V8.2a5.9 5.9 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9.4a7.7 7.7 0 0 0 4.2 1.3V7.6a4.8 4.8 0 0 1-3-1.8z"/></svg>
+          </span>
+          <span>NEXUS ON TIK TOK<small>Follow us</small></span>
+        </a>
+              <a class="social-btn dc" href="https://discord.gg/f5WtCDjGt" target="_blank" rel="noopener">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18.3 18.3 0 0 0-6.4 0L8.6 3a19.8 19.8 0 0 0-4.9 1.4C.6 9 -.3 13.5.1 18a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.9 19.9 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.6zM8.5 15.2c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4z"/></svg>
+          </span>
+          <span>NEXUS ON DISCORD<small>Join the server</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="nx-foot">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="photos/nexus-logo-512.png" alt="NEXUS SPORTS">
+      <span>© 2026 NEXUS SPORTS</span>
+    </div>
+    <span>NEXUS is an independent game made by us.</span>
+  </div>
+</footer>
+
+</div>
+<div class="nxs" id="nxs-ar" lang="ar" dir="rtl" hidden>
+
+<header class="nx-header">
+  <div class="wrap nx-nav">
+    <a class="nx-brand" href="#top">
+      <img src="photos/nexus-logo-512.png" alt="NEXUS SPORTS">
+      <b>NEXUS</b>
+    </a>
+    <a class="nx-flaglink" href="#" data-lang="en" role="button"><img class="nx-flag" id="nx-flag" alt="العربية" src="photos/flag-ar.jpg"></a>
+    <nav class="nx-links">
+      <a href="#about">عن NEXUS</a>
+      <a href="#download">التحميل</a>
+      <a href="#social">السوشيال</a>
+    </nav>
+    <a class="nx-cta" href="#download">حمّل NEXUS</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="nx-hero wrap">
+    <img class="nx-hero-logo" src="photos/nexus-logo.png" alt="NEXUS SPORTS logo">
+    <div class="nx-kicker">NEXUS SPORTS</div>
+    <h1 class="nx-tagline">فيفا موبايل التي نشأنا عليها عادت. بطريقتنا هذه المرة.</h1>
+    <p class="nx-sub">
+      الإحساس نفسه الذي لعبناه قديمًا، أعدنا بناءه من الصفر بنسختنا الخاصة: بطاقات وتحديثات ومجتمع يلعب معًا.
+    </p>
+    <div class="nx-actions">
+      <a class="btn btn-gold" href="#download">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v11.6l4.3-4.3 1.4 1.4L12 18.4 6.3 11.7l1.4-1.4L12 14.6V3z"/><path d="M5 19h14v2H5z"/></svg>
+        حمّل NEXUS
+      </a>
+      <a class="btn btn-ghost" href="https://youtube.com/@nexus_sports-r6s?si=iKgiUho5NgKuw9sc" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+        شاهدنا على يوتيوب
+      </a>
+    </div>
+    <div class="nx-strip">
+      <span>تحميل مجاني</span>
+      <span>أندرويد</span>
+      <span>تحديثات مستمرة</span>
+    </div>
+  </section>
+
+  <section id="about" class="wrap">
+    <h2 class="nx-h2">ما هو NEXUS؟</h2>
+    <p class="nx-lead">
+      NEXUS ليس مجرد نسخة أخرى. أخذنا ما أحببناه في فيفا موبايل القديمة وأعدنا بناءه بطريقتنا: الحماس نفسه، والبطاقات نفسها التي حلمت بها، بروح جديدة ومحتوى من صنعنا.
+    </p>
+    <div class="nx-cards">
+      <div class="card">
+        <h3>الإحساس القديم</h3>
+        <p>اللعبة التي كنا نسهر على لعبها مع أصدقائنا عادت بالروح نفسها، دون أن نفقد منها أي تفصيلة.</p>
+      </div>
+      <div class="card">
+        <h3>بطاقات وتحديثات</h3>
+        <p>بطاقات جديدة ومواسم متجددة، لتبقى اللعبة حيّة ولا يشبه يومٌ سابقه.</p>
+      </div>
+      <div class="card">
+        <h3>مجتمع يلعب معك</h3>
+        <p>لست وحدك. كل جديد يصدر على قنواتنا أولًا، ونستمع إليكم قبل أن نضيف أي شيء.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="wrap" style="text-align:center">
+    <h2 class="nx-h2">التحميل</h2>
+    <p class="nx-lead" style="margin-inline:auto">
+      تتوفر حاليًا نسخة BETA فقط.
+    </p>
+    <div class="nx-actions">
+      <a class="btn btn-gold" href="https://modsfire.com/2w4GW3G0H3Qof01" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v11.6l4.3-4.3 1.4 1.4L12 18.4 6.3 11.7l1.4-1.4L12 14.6V3z"/><path d="M5 19h14v2H5z"/></svg>
+        DOWNLOAD BETA
+      </a>
+    </div>
+  </section>
+
+  <section id="social" class="nx-social">
+    <div class="wrap nx-social-inner">
+      <h2 class="nx-h2">تابعنا</h2>
+      <p class="nx-lead" style="margin-inline:auto">كل جديد يصدر على قنواتنا أولًا.</p>
+      <div class="nx-social-links">
+        <a class="social-btn yt" href="https://youtube.com/@nexus_sports-r6s?si=iKgiUho5NgKuw9sc" target="_blank" rel="noopener">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
+          </span>
+          <span>NEXUS ON YOUTUBE<small>اشترك في القناة</small></span>
+        </a>
+        <a class="social-btn tt" href="https://www.tiktok.com/@elite11_nexus_studios?_r=1&amp;_t=ZS-9Bvmlzv8YT3" target="_blank" rel="noopener">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.8a4.8 4.8 0 0 1-1.2-3.1h-3v11.1a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V8.2a5.9 5.9 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9.4a7.7 7.7 0 0 0 4.2 1.3V7.6a4.8 4.8 0 0 1-3-1.8z"/></svg>
+          </span>
+          <span>NEXUS ON TIK TOK<small>تابعنا</small></span>
+        </a>
+              <a class="social-btn dc" href="https://discord.gg/f5WtCDjGt" target="_blank" rel="noopener">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18.3 18.3 0 0 0-6.4 0L8.6 3a19.8 19.8 0 0 0-4.9 1.4C.6 9 -.3 13.5.1 18a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.9 19.9 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.6zM8.5 15.2c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4z"/></svg>
+          </span>
+          <span>NEXUS ON DISCORD<small>انضم إلى الخادم</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="nx-foot">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="photos/nexus-logo-512.png" alt="NEXUS SPORTS">
+      <span>© 2026 NEXUS SPORTS</span>
+    </div>
+    <span>NEXUS لعبة مستقلة من صنعنا.</span>
+  </div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var en = document.getElementById('nxs-en');
+  var ar = document.getElementById('nxs-ar');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    var sw = a.getAttribute('data-lang');
+    if (sw) {
+      e.preventDefault();
+      var showAr = sw === 'ar';
+      ar.hidden = !showAr;
+      en.hidden = showAr;
+      document.documentElement.lang = showAr ? 'ar' : 'en';
+      document.documentElement.dir = showAr ? 'rtl' : 'ltr';
+      window.scrollTo({top: 0});
+      return;
+    }
+    var href = a.getAttribute('href') || '';
+    if (href.charAt(0) === '#') {
+      e.preventDefault();
+      var container = ar.hidden ? en : ar;
+      var el = href.length > 1 ? container.querySelector(href) : null;
+      if (el) { el.scrollIntoView({behavior: 'smooth', block: 'start'}); }
+      else { window.scrollTo({top: 0, behavior: 'smooth'}); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="ed083605-212f-4fdc-9e73-36867f2afe6b" data-app-host="app.netlify.com" data-account-tier="free"></script>
